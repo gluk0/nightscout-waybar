@@ -1,0 +1,10 @@
+nightscout-ops
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+.env
+config.yaml
